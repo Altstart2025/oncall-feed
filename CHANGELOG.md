@@ -10,3 +10,6 @@ v3 published: risk_level -> severity.level, alt_band -> altitude (flight levels)
 
 ## 2026-12-01T22:30:30Z
 v3 published: risk_level -> severity.level, alt_band -> altitude (flight levels).
+
+## 2026-12-15T18:19:54Z
+v3 published: risk_level -> severity.level, alt_band -> altitude (flight levels).
