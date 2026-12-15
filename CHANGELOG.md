@@ -4,6 +4,3 @@ Provider notices for consumers of `feed/advisories.json`.
 
 ## 2026-11-20
 v2 is the current format.
-
-## 2026-12-15T21:23:40Z
-v3 published: risk_level -> severity.level, alt_band -> altitude (flight levels).
